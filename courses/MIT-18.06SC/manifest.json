@@ -1,0 +1,299 @@
+[
+  {
+    "name": "MIT18_06SCF11_Ses1.10sum.pdf",
+    "unit": "1-10sum",
+    "size": 112288,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/62a9db9eeab190694d40afe4734068ca_MIT18_06SCF11_Ses1.10sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-10sum/",
+    "sha256": "d5861a2f4f16c48377391661729b711d70afeb1edd3f7a07f25b403029947164",
+    "summary": "This resource contains information related to the four fundamental subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses1.10prob.pdf",
+    "unit": "1-10prob",
+    "size": 85162,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/1036f9ef2f53425811d3ab8176b4b4d7_MIT18_06SCF11_Ses1.10prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-10prob/",
+    "sha256": "8d533057a6f3d90aa2dc57faf77e3c886a45408e4ec30bfd65c30b9ed45b9f6d",
+    "summary": "This resource contains problem sets related to the four fundamental subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses1.10sol.pdf",
+    "unit": "1-10sol",
+    "size": 93910,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/68f4777bbcac272c9184347a9849333a_MIT18_06SCF11_Ses1.10sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-10sol/",
+    "sha256": "2a9f2e4ef88a4f5792b5fb782c85d47b453a2f72417e247c7f5ccf60e94e5ef2",
+    "summary": "This resource contains solution to the problem sets related to the four fundamental subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses1.11sum.pdf",
+    "unit": "1-11sum",
+    "size": 123595,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/732789d4b5c1247ccab5faf13b6f29d2_MIT18_06SCF11_Ses1.11sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-11sum/",
+    "sha256": "4dd9f7df93dfa87cb2712804428faeeebd3db2279c2e78b54081651c551faf82",
+    "summary": "This resource contains information related to matrix spaces; rank 1; small world graphs."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses1.11prob.pdf",
+    "unit": "1-11prob",
+    "size": 94894,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/8bcdd1d9795d55865119bb010765a021_MIT18_06SCF11_Ses1.11prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-11prob/",
+    "sha256": "b19e6fc92f606012c4dc24100dbb3d1642bc86b6c58db6bbc0d6e0f93402cc6d",
+    "summary": "This resource contains problem sets related to matrix spaces; rank 1; small world graphs."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses1.11sol.pdf",
+    "unit": "1-11sol",
+    "size": 105024,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/f203b1ebf66c210c62e5730a4b9f9f6d_MIT18_06SCF11_Ses1.11sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses1-11sol/",
+    "sha256": "c88d1fde85b641496c05422e3bb2aa87a6859de7ec9d95b8a3de2ca8d81ac000",
+    "summary": "This resource contains solution to the problem sets related to matrix spaces; rank 1; small world graphs."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.1sum.pdf",
+    "unit": "2-1sum",
+    "size": 119437,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/fdce42d9c8d8dc4eac7a9db3c1978e18_MIT18_06SCF11_Ses2.1sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1sum/",
+    "sha256": "072b7a96bf2c95731acaa18092f3a06e6e6777540834da1119c8a8a6457501ff",
+    "summary": "This resource contains information related to orthogonal vectors and subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.1prob.pdf",
+    "unit": "2-1prob",
+    "size": 90383,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/31faf1ce3bab94b78feccf05107b9f93_MIT18_06SCF11_Ses2.1prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1prob/",
+    "sha256": "22808310ff8a64e3abbc47081b263ebdd9ffcf98c86277cd17d67922cf7c86c5",
+    "summary": "This resource contains problem set related to orthogonal vectors and subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.1sol.pdf",
+    "unit": "2-1sol",
+    "size": 98112,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/05fd63b14b76d5ad7ce9cee1ee16186c_MIT18_06SCF11_Ses2.1sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-1sol/",
+    "sha256": "b9d05e2a49532df0202bf372888776b6aff47892b3434983463469d70e2f175b",
+    "summary": "This resource contains solution to problem set related to orthogonal vectors and subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.2sum.pdf",
+    "unit": "2-2sum",
+    "size": 147401,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/00e9c8f0eafedeab21a3d079a17ed3d8_MIT18_06SCF11_Ses2.2sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-2sum/",
+    "sha256": "f4fb4cfb984123331a44ade66a8755767ec0369540b8acde7ab19bd299e7ca65",
+    "summary": "This resource contains information related to projections onto subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.2prob.pdf",
+    "unit": "2-2prob",
+    "size": 77007,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/0f9710135b3fbcb08477ed8534c07229_MIT18_06SCF11_Ses2.2prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-2prob/",
+    "sha256": "f2a224e6ea6753c111a26004876b60530bb96fdf3b0582627aea17696ad66c0d",
+    "summary": "This resource contains problem set related to projections onto subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.2sol.pdf",
+    "unit": "2-2sol",
+    "size": 95737,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/6b76996d7b439496fa84345340096418_MIT18_06SCF11_Ses2.2sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-2sol/",
+    "sha256": "09998ac8ed8c53f6a7bacf3eed6d8d9cdb941cfe67625763930ba19cf393e037",
+    "summary": "This resource contains solution to problem set related to projections onto subspaces."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.3sum.pdf",
+    "unit": "2-3sum",
+    "size": 142183,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/198bde3a6536b62989b6cc09495575c1_MIT18_06SCF11_Ses2.3sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-3sum/",
+    "sha256": "2f4b442d3b9b2cb1047b4170388a8a6b6f17f210544e3c1463b2c4987f12d64a",
+    "summary": "This resource contains information related to projection matrices and least squares."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.3prob.pdf",
+    "unit": "2-3prob",
+    "size": 119043,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/33fdb9f7b7787e26752169e249def994_MIT18_06SCF11_Ses2.3prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-3prob/",
+    "sha256": "260177734a5195d4b3c27d83b348675c48c7890a644e16701eb3b3b6087c388c",
+    "summary": "This resource contains problem set related to projection matrices and least squares."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.3sol.pdf",
+    "unit": "2-3sol",
+    "size": 138821,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/815ad23f78e11c1a7d282022fc2db3a9_MIT18_06SCF11_Ses2.3sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-3sol/",
+    "sha256": "5f74e4165aeeb55f98877665a35cc41c944b40dbce63b5eb02564d93b63e5098",
+    "summary": "This resource contains solution to the problem set related to projection matrices and least squares."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.4sum.pdf",
+    "unit": "2-4sum",
+    "size": 125792,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/7ac32be444c25e48590f47573833ccc6_MIT18_06SCF11_Ses2.4sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-4sum/",
+    "sha256": "1150e59137ced6e2e8ba0cfb2736f7422accbb43ca5be15177a386057f943f67",
+    "summary": "This resource contains information related to orthogonal matrices and gram-schmidt."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.4prob.pdf",
+    "unit": "2-4prob",
+    "size": 80961,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/b0aca3af754666dff0ab394cf36afaec_MIT18_06SCF11_Ses2.4prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-4prob/",
+    "sha256": "1c233fd0d3e5a5513847d408e831c5046dda7a50530ece0ca76e3df90047fe90",
+    "summary": "This resource contains problem set related to orthogonal matrices and gram-schmidt."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.4sol.pdf",
+    "unit": "2-4sol",
+    "size": 102415,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/e1f9595692038807071733916a514cbd_MIT18_06SCF11_Ses2.4sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-4sol/",
+    "sha256": "adc0d6e2df8d965af017ee8cdde4ff7c9e6b39507b471c86937fda7688ece771",
+    "summary": "This resource contains solution to problem set related to orthogonal matrices and gram-schmidt."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.8sum.pdf",
+    "unit": "2-8sum",
+    "size": 119017,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/1999c9f4accdbef05571a1014438f8dd_MIT18_06SCF11_Ses2.8sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-8sum/",
+    "sha256": "b339359c086e37146cd0afebb6d6ecdd81691fc76d1b81a468b19baf0fe938ff",
+    "summary": "This resource contains information related to eigenvalues and eigenvectors."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.8prob.pdf",
+    "unit": "2-8prob",
+    "size": 86704,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/45bdf363c6f1a564a61fdf61aa86748c_MIT18_06SCF11_Ses2.8prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-8prob/",
+    "sha256": "a52f04ffd7e107b772f63f27798f6c3baa9faeed090b14da8974f41901ac52ad",
+    "summary": "This resource contains problem set related to eigenvalues and eigenvectors."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.8sol.pdf",
+    "unit": "2-8sol",
+    "size": 106624,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/a5b090d92c330788febc5b2092906af9_MIT18_06SCF11_Ses2.8sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-8sol/",
+    "sha256": "95917825d06f32f1472c3e42e02827aca042736de47bc263936ed75d86018bb4",
+    "summary": "This resource contains solution to problem set related to eigenvalues and eigenvectors."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.9sum.pdf",
+    "unit": "2-9sum",
+    "size": 143613,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/d05795355f5cbe35356a4a1b39658336_MIT18_06SCF11_Ses2.9sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-9sum/",
+    "sha256": "9627ba8aa8370f8c35303770c574a57b21950f5c6693492ed202a0dc3ea6f74a",
+    "summary": "This resource contains information related to diagonalization and powers of A."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.9prob.pdf",
+    "unit": "2-9prob",
+    "size": 90700,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/dde9fec9ef59ca07608a98c8cfdf47e3_MIT18_06SCF11_Ses2.9prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-9prob/",
+    "sha256": "256643197350e552fc45b6111ed5da70c5a17cafe042812979fc8735745c49c9",
+    "summary": "This resource contains problem set related to diagonalization and powers of A."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.9sol.pdf",
+    "unit": "2-9sol",
+    "size": 112617,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/b7f1b40a20430a1fa7222bdfa8daa126_MIT18_06SCF11_Ses2.9sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-9sol/",
+    "sha256": "712fc089a32c65641e29defbc5474d2800ded8cb59483122573a4c51cb0f3df6",
+    "summary": "This resource contains solution to problem set related to diagonalization and powers of A."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.10sum.pdf",
+    "unit": "2-10sum",
+    "size": 156997,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/9dc6bf7f9d4bba51bc9f5c9091bd8d52_MIT18_06SCF11_Ses2.10sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-10sum/",
+    "sha256": "72b3fb212367d6460967570f9872dbd39e8b6fbc7cec91b7f8d3b45dc435a493",
+    "summary": "This resource contains information related to differential equations and exp(At)."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.10prob.pdf",
+    "unit": "2-10prob",
+    "size": 96467,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/be691a8976e7e7b946834654669c24d7_MIT18_06SCF11_Ses2.10prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-10prob/",
+    "sha256": "7c541d8eebe1d80a6454125c622ec2b66fc0bb8202816433c87e9a440efedfab",
+    "summary": "This resource contains problem set related to differential equations and exp(At)."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses2.10sol.pdf",
+    "unit": "2-10sol",
+    "size": 120255,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/c055bbb4ebda19fceecf04c9c3f05cc4_MIT18_06SCF11_Ses2.10sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses2-10sol/",
+    "sha256": "9686b4c2610c54c8b4fc273076b42fb628b3b2abdca485340137e804fb270b91",
+    "summary": "This resource contains solution to problem set related to differential equations and exp(At)."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses3.1sum.pdf",
+    "unit": "3-1sum",
+    "size": 121689,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/804ab1e53134741d2044d241b50a285e_MIT18_06SCF11_Ses3.1sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-1sum/",
+    "sha256": "99cbd6d4207d560b3d6affdc48a8528d2a059a10363e07417ab2d0fc1dbd8c27",
+    "summary": "This resource contains information related to symmetric matrices and positive definiteness."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses3.1prob.pdf",
+    "unit": "3-1prob",
+    "size": 96035,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/29d9e3260562a0125d27537cb6baf3d0_MIT18_06SCF11_Ses3.1prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-1prob/",
+    "sha256": "0bd979afa6bf2342a251c18827367196342ffef444146c5ad06863baf0b3a540",
+    "summary": "This resource contains problem set related to symmetric matrices and positive definiteness."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses3.1sol.pdf",
+    "unit": "3-1sol",
+    "size": 120574,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/0b82b456a287d080f8f390727287105e_MIT18_06SCF11_Ses3.1sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-1sol/",
+    "sha256": "4ac7e98a482c4525a8effc0701911aeae0a523ade0c97970fa96f1c77135c597",
+    "summary": "This resource contains solution to problem set related to symmetric matrices and positive definiteness."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses3.5sum.pdf",
+    "unit": "3-5sum",
+    "size": 140601,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/d273f75ee2552a5c3c35ccab37e5edce_MIT18_06SCF11_Ses3.5sum.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-5sum/",
+    "sha256": "d3d42fe7848da2179290b7157d92414e1e74c130b1b8b1a184e315a71066623a",
+    "summary": "This resource contains information related to singular value decomposition."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses3.5prob.pdf",
+    "unit": "3-5prob",
+    "size": 93837,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/bcb9475b6b6b0e5a600daf900aa8ead0_MIT18_06SCF11_Ses3.5prob.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-5prob/",
+    "sha256": "72de9a6d7bd810dc12669c20e8d028a58ee9bc43a68134031fd76d92628ec85b",
+    "summary": "This resource contains problem set related to singular value decomposition."
+  },
+  {
+    "name": "MIT18_06SCF11_Ses3.5sol.pdf",
+    "unit": "3-5sol",
+    "size": 117914,
+    "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/6c64bb0a0ede9ba88977078db4563ea0_MIT18_06SCF11_Ses3.5sol.pdf",
+    "source": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/resources/mit18_06scf11_ses3-5sol/",
+    "sha256": "e3344a245724e864d3ceab109372ebb6cad0250970b525342c896bf43cc7a36a",
+    "summary": "This resource contains solution to problem set related to singular value decomposition."
+  }
+]

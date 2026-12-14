@@ -1,0 +1,102 @@
+[
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap02.pdf",
+    "unit": 2,
+    "size": 571536,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap02.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap02/",
+    "sha256": "935ce412aa7c2102e16c4a9c9c801245d2de695a5b937503e249d5ca8fb319d1",
+    "summary": "This resource contains information about signals and systems."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap03.pdf",
+    "unit": 3,
+    "size": 764296,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap03.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap03/",
+    "sha256": "db5f993e404c309938dc81ff5028b206d3bc5d5cc11827cc48c3c8d7063f6f38",
+    "summary": "This resource contains information about transform representation of signals and LTI systems."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap04.pdf",
+    "unit": 4,
+    "size": 453394,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap04.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap04/",
+    "sha256": "9d88306b51fdcf8158a3d9c8ae02280b467b9cd85a9173ad7c5c6cf2189780b6",
+    "summary": "This resource contains information about state-space models."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap05.pdf",
+    "unit": 5,
+    "size": 368743,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap05.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap05/",
+    "sha256": "c99ee421638e354b2a9461d12b7a47d4ba25b4b9c6b6e0852aac1cfa911e818d",
+    "summary": "This resource contains information about properties of LTI state-space models."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap06.pdf",
+    "unit": 6,
+    "size": 447229,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap06.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap06/",
+    "sha256": "07457761ab8c3efc1e7aed604b2ceb1d853425f0eb3fbaf279e7385c808977da",
+    "summary": "This resource contains information about state observers and state feedback."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap08.pdf",
+    "unit": 8,
+    "size": 573877,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap08.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap08/",
+    "sha256": "98bc2a5ad642bd74a5de421d9bcc104c378c9c25aab7c958267d04dca39d7786",
+    "summary": "This resource contains information about estimation with minimum mean square error."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap09.pdf",
+    "unit": 9,
+    "size": 459514,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap09.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap09/",
+    "sha256": "509dc31aa3642ae8e0892d5d69adb783dc6ff32ce55c83e5d081544195a124ab",
+    "summary": "This resource contains information about random processes."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap10.pdf",
+    "unit": 10,
+    "size": 318039,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap10.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap10/",
+    "sha256": "3a75cb41055bfc9d1298c3b653a64007e5db8d6fa1bff06f6e6bb57d4f7562bc",
+    "summary": "This resource contains information about power spectral density."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap13.pdf",
+    "unit": 13,
+    "size": 412393,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap13.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap13/",
+    "sha256": "b15d0050bbb3cfb6bc55c77608033811e5587392e631fdfcf85e342aee6ca484",
+    "summary": "This resource contains information about hypothesis testing."
+  },
+  {
+    "course": "MIT-6.011",
+    "name": "MIT6_011S10_chap14.pdf",
+    "unit": 14,
+    "size": 390590,
+    "url": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/MIT6_011S10_chap14.pdf",
+    "source": "https://ocw.mit.edu/courses/6-011-introduction-to-communication-control-and-signal-processing-spring-2010/resources/mit6_011s10_chap14/",
+    "sha256": "0de1fa6ffa57de4441b7bb7b1f0bcf3c92be26c36bd150e0c5cc23c17f2c3f00",
+    "summary": "This resource contains information about signal detection."
+  }
+]
